@@ -1,2 +1,2 @@
 Those are the core of the mods functionality. They are a tiered block that acts as the base for turrets. It supports RF, EU (IndustrialCraft2) and Tesla as Energy support and can be powered by redstone and via solar panel as well.
-You can put Turrets on all sides of the block, just note that every turret needs a minimum tier of base to be able to be placed.
+You can put Turrets on all sides of the block, just note that every turret needs a minimum tier of base to be able to be placed. All the settings for a modular turret is being stored and set in the base that holds the turrets. In their GUI you should find most descriptions pretty easily (Tooltips are still WIP).
