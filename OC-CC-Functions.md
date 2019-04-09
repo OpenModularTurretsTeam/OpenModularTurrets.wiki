@@ -1,4 +1,5 @@
-###  A list of all the functions for OC/CC peripherals
+###  A list of all the functions for OC/CC peripherals.
+Note that this required either a serial access addon. Recent builds also have this enabled by default on tier 5 bases.
 
 #### Turret Bases
 |function name   | description   |
