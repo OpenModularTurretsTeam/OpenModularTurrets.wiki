@@ -13,6 +13,7 @@ Note that this requires a serial access addon. Recent builds also have this enab
 |setAttacksPlayers(args)     |function(state:boolean):void; sets attack players or not.  |
 |getTrustedPlayers()         |function():table; returns a table of all trusted players on this base.  |
 |addTrustedPlayer(args)      |function(name:String, [canOpenGUI:boolean, canChangeTargeting:boolean, admin:boolean]):string; adds Trusted player to Trustlist, can return Error in String.   |
+|removeTrustedPlayer(args)   |function(name:String):string; removes trusted player from trust list.   |
 |getMaxEnergyStorage()       |function():int; returns maximum energy storage.  |
 |getCurrentEnergyStorage()   |function():int; returns current energy stored.   |
 |getActive()                 |function():boolean; returns if the turret is currently active.   |
