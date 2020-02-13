@@ -15,7 +15,7 @@ Note that this requires a serial access addon. Recent builds also have this enab
 |getTrustedPlayer(args)         |function():table; tries to return a specific trusted player from this base|
 |addTrustedPlayer(args)         |function(name:String, [accessLevel:Integer]):boolean;  adds trusted player to trustlist. Can return error. |
 |removeTrustedPlayer(args)      |function(name:String):string; removes trusted player from trust list. |
-|changeTrustedPlayerAccess(args)|function(name:String, accessLevel:Integer):string; change players access level. Can return error.|
+|changeAccessLevel(args)|function(name:String, accessLevel:Integer):string; change players access level. Can return error.|
 |getMaxEnergyStorage()          |function():int; returns maximum energy storage.  |
 |getCurrentEnergyStorage()       |function():int; returns current energy stored.   |
 |getActive()                    |function():boolean; returns if the turret is currently active.   |
