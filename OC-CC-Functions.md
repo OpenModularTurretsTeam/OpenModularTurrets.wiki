@@ -1,5 +1,7 @@
+> **Minecraft 1.12.2 (OMT 3.x) only.** Version 4.x (1.20.1 and newer) has no OpenComputers or ComputerCraft integration and no Serial Port addon.
+
 ###  A list of all the functions for OC/CC peripherals.
-Note that this requires a serial access addon. Recent builds also have this enabled by default on tier 5 bases.
+Note that this requires a serial port addon. Recent 3.x builds also have this enabled by default on tier 5 bases.
 
 #### Turret Bases
 |function name   | description   |
