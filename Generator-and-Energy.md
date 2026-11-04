@@ -19,6 +19,9 @@ The Generator burns furnace fuel (coal, wood, lava buckets …) and pushes its e
 | Max output per tick (all sides together) | 65,536 |
 
 It stops burning while its buffer is full, so no fuel is wasted.
+[Inventory expanders](#inventory-expanders) work on the generator too: each one placed against it lets every fuel slot hold more stacks.
+
+![Generator with a tier 1 inventory expander on top and a tier 3 one on its side](images/generator-expanders.png)
 
 **Energy Multiplier upgrade**: up to 4 in the generator's upgrade slot.
 Each one **doubles** both the energy produced per tick and the fuel burnt per tick, so a fuel item still gives the same total energy, only faster (up to 16×).
@@ -32,7 +35,7 @@ See [[Upgrades and Addons]].
 
 ## Inventory Expanders
 
-Inventory expanders (tiers 1–3) are small plates placed against a turret base or a generator.
+Inventory expanders (tiers 1–3) are small plates placed against a turret base **or a generator**; they work the same on both.
 They have no inventory of their own; instead every **ammo slot** of the base, or **fuel slot** of the generator, holds more stacks:
 
 | Tier | Extra stacks per slot |

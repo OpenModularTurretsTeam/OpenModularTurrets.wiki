@@ -36,5 +36,4 @@ The **Energy Multiplier** upgrade belongs to the [Generator](Generator-and-Energ
 | **Solar Panel** | 1 | generates 10 RF/t in sunlight |
 | **Redstone Reactor** | 1 | burns redstone dust (1,600 RF) or redstone blocks (14,400 RF) from the ammo slots when the energy fits into the base |
 | **Turret Concealer** | 1 | turrets retract into the base while they are not shooting |
-
-The Serial Port addon (OpenComputers / ComputerCraft) from 1.12.2 does not exist in 4.x, see [[OC CC Functions]].
+| **Serial Port** (1.12.2 only) | 1 | lets OpenComputers and ComputerCraft control the base (tier 5 bases do not need it), see [[OC CC Functions]] |

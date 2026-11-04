@@ -5,6 +5,9 @@ Turrets never target their base's owner, its trusted players or members of the o
 
 The **Trusted Players** button in the base GUI opens the trust list.
 Each trusted player has an access level; each level includes all rights of the levels below it.
+Add a player by name with **+**, select them in the list and change their level with the **Permissions** buttons.
+
+![Trusted player list](images/trusted-players.png)
 
 | Level | Rights |
 |---|---|

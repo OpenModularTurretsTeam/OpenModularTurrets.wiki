@@ -1,9 +1,13 @@
 Turret bases and [camouflage traps](Passive-Defense#camouflage-trap) can be disguised as another block.
 
+![A tier 5 turret base disguised as stone bricks](images/camouflaged-base.png)
+
 ## Setting the camouflage
 
 1. Open the base GUI and press **Camouflage**, or right-click a camouflage trap (admin access needed).
 2. Click the **disguise slot** with a block to use it, or click it empty-handed to reset to the normal look.
+
+![Camouflage menu](images/camouflage-menu.png)
 
 Any **full block** works, opaque or transparent (glass, leaves …).
 Blocks with a block entity cannot be used, except OMT's hardened blocks.

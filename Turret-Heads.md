@@ -47,6 +47,16 @@ Inaccuracy is in percent (0 = perfectly accurate).
 Projectile turrets lead moving targets and compensate for projectile drop.
 Turrets need line of sight to the target and cannot aim into their own base.
 
+## Gallery
+
+| | | |
+|---|---|---|
+| ![Disposable Item Turret](images/disposable-item-turret.png)<br>Disposable Item | ![Potato Cannon Turret](images/potato-cannon-turret.png)<br>Potato Cannon | ![Crossbow Turret](images/crossbow-turret.png)<br>Crossbow |
+| ![Melee Turret](images/melee-turret.png)<br>Melee (blades retracted) | ![Gun Turret](images/machine-gun-turret.png)<br>Gun | ![Incendiary Turret](images/incendiary-turret.png)<br>Incendiary |
+| ![Grenade Launcher Turret](images/grenade-turret.png)<br>Grenade Launcher | ![Slowing Turret](images/slowing-turret.png)<br>Slowing | ![Rocket Launcher Turret](images/rocket-turret.png)<br>Rocket Launcher |
+| ![Teleporter Turret](images/teleporter-turret.png)<br>Teleporter (has just pulled its target on top) | ![Arc Turret](images/arc-turret.png)<br>Arc | ![Rail Gun Turret](images/rail-gun-turret.png)<br>Rail Gun |
+| ![Plasma Launcher Turret](images/plasma-turret.png)<br>Plasma Launcher | | |
+
 ## Upgrades that don't apply
 
 The **Melee, Slowing, Teleporter and Rail Gun** turrets ignore Scatter Shot upgrades (no extra shots, ammo, energy or scatter).

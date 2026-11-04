@@ -3,8 +3,9 @@ Welcome to the Open Modular Turrets wiki!
 Open Modular Turrets (OMT) lets you build **turret bases**, mount **turrets** on their faces and keep your home safe from mobs and unwanted visitors, whether you are online or offline.
 It also includes the blocks of the former *Open Modular Passive Defense* (hardened blocks, walls, fences and the camouflage trap).
 
-This wiki describes **version 4.x** (Minecraft 1.20.1, 1.21.1 and 1.21.11).
-Pages that only apply to the old 3.x versions for Minecraft 1.12.2 say so at the top.
+This wiki describes **version 4.x**, which exists for Minecraft 1.12.2 (Forge) and for Minecraft 1.20.1, 1.21.1 and 1.21.11.
+Both lines share the same gameplay; where they differ, the page says so.
+The screenshots were taken on Minecraft 1.12.2.
 
 ## Versions and loaders
 
@@ -14,11 +15,14 @@ Pages that only apply to the old 3.x versions for Minecraft 1.12.2 say so at the
 | 1.20.1 | Forge | native Forge build, or the Fabric jar through Sinytra Connector |
 | 1.21.1 | Fabric, NeoForge | NeoForge build is native, no extra mods needed |
 | 1.21.11 | Fabric, NeoForge | |
-| 1.12.2 | Forge | old 3.x line, see [[OC CC Functions]] for its computer integration |
+| 1.12.2 | Forge | needs [OMLib](https://www.curseforge.com/minecraft/mc-mods/omlib); passive defense is the separate, optional [Open Modular Passive Defense](https://www.curseforge.com/minecraft/mc-mods/ompd) |
 
-The library **OMLib** is bundled inside the jar; you do not need to install it separately.
+**1.20.1 and newer:** the library OMLib and the passive defense blocks are bundled inside the jar; you do not need to install anything else.
 Energy uses Team Reborn Energy on Fabric and the energy capability on (Neo)Forge, so power from other tech mods works.
 [Jade](https://modrinth.com/mod/jade) shows tooltips for turret bases, turrets and owned blocks if installed.
+
+**1.12.2:** install OMLib next to the mod; Open Modular Passive Defense is optional.
+It integrates with JEI, HWYLA, The One Probe, OpenComputers and ComputerCraft (see [[OC CC Functions]]).
 
 ## Pages
 

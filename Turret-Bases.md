@@ -1,6 +1,8 @@
 Turret bases are the core of the mod.
 Turrets are mounted on the faces of a base, and the base handles everything they share: **targeting settings, energy, ammo, upgrades, addons and the trusted player list**.
 
+![Turret bases, tier 1 to 5](images/turret-bases.png)
+
 ## Tiers
 
 Bases come in 5 tiers. Every turret needs a minimum base tier (see [[Turret Heads]]); a turret on a base of a lower tier drops off.
@@ -15,6 +17,7 @@ Bases come in 5 tiers. Every turret needs a minimum base tier (see [[Turret Head
 
 All values are defaults and can be changed in the [[Configuration]] (`bases.tier_1` … `bases.tier_5`).
 Every base has 9 ammo slots; [inventory expanders](Generator-and-Energy#inventory-expanders) placed against the base make each slot hold more stacks.
+The same expanders also work on the [Generator](Generator-and-Energy#generator), where they enlarge its fuel slots.
 
 ## Placing turrets
 
@@ -32,6 +35,8 @@ See [[Generator and Energy]].
 
 ## GUI
 
+![Turret base GUI](images/turret-base-gui.png)
+
 Right-clicking a base (with at least the *open GUI* access level) opens its GUI: ammo slots, addon and upgrade slots, energy, range and kill counters.
 The info panel to the left shows the current max stack size of the ammo slots.
 
@@ -42,6 +47,8 @@ The info panel to the left shows the current max stack size of the ammo slots.
 - **Camouflage**: see [[Camouflage]].
 
 Hoppers and pipes can insert ammo into a base, but cannot take it out, so nobody can disarm someone else's base that way.
+
+![Configure screen of a turret base](images/turret-base-configure.png)
 
 ### Redstone modes
 
