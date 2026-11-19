@@ -21,6 +21,9 @@ Camouflage traps have their own trust list (button "Trusted" in the camouflage m
 Trusted players are normally not hurt if a turret hits them by accident; servers can change that with `turrets.turretDamageTrustedPlayers`.
 With `general.canOPAccessOwnedBlocks` operators may open every base and are never targeted.
 
+**1.12.2 only:** servers in offline mode can enable OMLib's `offlineModeSupport` (`config/omlib.cfg`); owners and trusted players are then also recognised by their name, ignoring case.
+When a renamed owner or trusted player right-clicks a turret base, the base stores their new name, so their old name no longer matches another player.
+
 ## Claiming unowned blocks
 
 Blocks placed without a player, e.g. by `/setblock`, a structure or a machine, have **no owner**.
