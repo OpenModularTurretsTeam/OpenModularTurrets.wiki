@@ -2,7 +2,7 @@ Since 4.0, other mods can add their own turrets to Open Modular Turrets, on Fabr
 An added turret is a full turret: it mounts on a base, uses the base's targeting, energy, ammo, upgrades, addons and trusted players, gets its own config entry and shows up in the OMT creative tab, tooltips and Jade.
 The 14 built-in turrets are registered through the same API.
 
-The full developer documentation with code examples is in the repository: **[docs/turret-api.md](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/blob/1.20.1%2B/docs/turret-api.md)**.
+The full developer documentation with code examples is in the repository: `docs/turret-api.md` on the branch of your Minecraft version: **[1.20.1](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/blob/1.20.1/docs/turret-api.md)**, **[1.21.1](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/blob/1.21.1/docs/turret-api.md)**, **[1.21.11](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/blob/1.21.11/docs/turret-api.md)**.
 
 ## Overview
 

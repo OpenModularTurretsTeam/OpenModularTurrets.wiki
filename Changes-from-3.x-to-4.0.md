@@ -1,8 +1,8 @@
 Version 4.0 is a rework of Open Modular Turrets 3.2 and Open Modular Passive Defense. It exists for Minecraft 1.12.2 (Forge) and as a port to Minecraft 1.20.1, 1.21.1 and 1.21.11 (Fabric, NeoForge and Forge).
 This page follows the 1.20.1+ changes; most of them were brought to 1.12.2 4.0 as well, see its [CHANGELOG](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/blob/1.12/CHANGELOG.md) for the exact list.
-Item and block IDs were flattened (e.g. `turret_base` with meta 0–4 became `turret_base_tier_one` … `turret_base_tier_five`); the full table is in [docs/id-mapping.md](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/blob/1.20.1%2B/docs/id-mapping.md).
+Item and block IDs were flattened (e.g. `turret_base` with meta 0–4 became `turret_base_tier_one` … `turret_base_tier_five`); the full table is in [docs/id-mapping.md](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/blob/1.21.11/docs/id-mapping.md).
 This page lists what works differently for players coming from 3.x.
-The full list of changes is in the [CHANGELOG](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/blob/1.20.1%2B/CHANGELOG.md).
+The full list of changes is in the [CHANGELOG](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/blob/1.21.11/CHANGELOG.md).
 
 ## Merged and bundled mods
 
