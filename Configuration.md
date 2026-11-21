@@ -49,7 +49,7 @@ One section per tier (`tier_1` … `tier_5`) with `baseMaxCharge`, `baseMaxIo`, 
 |---|---|---|
 | `allowBaseCamo` | true | bases can be camouflaged (restart needed) |
 | `baseBreakable` | false | bases can be broken with tools |
-| `allowContraptionMovement` | true | Create / Create Aeronautics contraptions may move bases and turrets |
+| `allowContraptionMovement` | true | Create / Create Aeronautics contraptions may move bases and turrets (1.21.1 only; deprecated on 1.20.1 and 1.21.11, where it has no effect) |
 | `unownedBasesActive` | false | bases without an owner fire at everyone instead of staying inert |
 | `claimSpreadLimit` | 1024 | how many connected blocks one claim may take over |
 
