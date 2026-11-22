@@ -41,6 +41,26 @@ Then one section per turret (`disposable_turret`, `machine_gun_turret`, …) wit
 
 Turrets added by other mods get the same keys under `addon_turrets."<mod id>:<turret>"`.
 
+#### Range falloff and turn rate (next release)
+
+> **Coming with the next release** of Open Modular Turrets for 1.12.2, 1.20.1, 1.21.1 and 1.21.11 ([#539](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/issues/539)); the released 4.0 versions do not have these keys yet.
+
+| Key | Where | Range | Default | Description |
+|---|---|---|---|---|
+| `aimTolerance` | `turrets` | 0–180 | 5 | turrets with a turn rate (`turnRate` above 0) fire only once their aim is at most this many degrees off the target |
+| `optimalRange` | each turret section | 0–1 | per turret | share of the range (with range upgrades) up to which the turret deals full damage; from there the damage falls linearly to `falloffDamage` at the end of the range; 1 = no falloff |
+| `falloffDamage` | each turret section | 0–1 | per turret | share of the damage dealt at the end of the range and beyond; 1 = no falloff |
+| `turnRate` | each turret section | 0–180 | per turret | degrees the turret turns per tick towards its target, on each axis; 0 turns instantly |
+
+The defaults per turret are in [[Turret Heads|Turret-Heads#defaults]]; how they work is described there and under [Aiming](Targeting-System#3-aiming).
+Turrets added by other mods get the defaults their mod sets, and without them no falloff and instant turning.
+
+- **1.20.1, 1.21.1 and 1.21.11:** in `config/openmodularturrets.json`, `aimTolerance` in the `turrets` section, the three others in every turret section and in every entry of `addon_turrets`.
+- **1.12.2:** the Forge config file `config/openmodularturrets.cfg` uses the same key names: `aimTolerance` in the `turrets` category, the three others in the section of every turret there; turrets added by other mods have them in `config/openmodularturrets_addon_turrets.cfg`.
+
+Existing config files get the new keys with their defaults on the next start, so existing worlds get the range falloff and the turn rates too.
+For the behaviour of 4.0, set `optimalRange` and `falloffDamage` to 1 and `turnRate` to 0.
+
 ### `bases`
 
 One section per tier (`tier_1` … `tier_5`) with `baseMaxCharge`, `baseMaxIo`, `baseMaxTurrets`, `baseAmmoStacks`, `baseBlastResistance` and `baseHardness` (see [[Turret Bases]]), plus:

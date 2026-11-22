@@ -47,6 +47,62 @@ Inaccuracy is in percent (0 = perfectly accurate).
 Projectile turrets lead moving targets and compensate for projectile drop.
 Turrets need line of sight to the target and cannot aim into their own base.
 
+## Range falloff and turn rate (next release)
+
+> **Coming with the next release** of Open Modular Turrets for 1.12.2, 1.20.1, 1.21.1 and 1.21.11 ([#539](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/issues/539)); the released 4.0 versions do not have it yet.
+
+**Range falloff:** a turret deals full damage up to a share of its range (`optimalRange`).
+From there its damage falls linearly down to a share of the damage (`falloffDamage`) at the end of the range, and hits beyond the range deal that share too.
+The range is the turret's range with its range upgrades, so range upgrades move the optimal range out as well.
+The falloff applies to the whole damage of a hit, including the bonus of the Damage Boost addon and the item bonus of the Disposable Item Turret.
+Projectile damage is no longer rounded down to whole points.
+
+How the distance is measured:
+- **Projectiles**: from where the projectile was launched to where it hits the entity.
+- **Explosions and bursts** (Incendiary Turret, Grenade Launcher, Rocket Launcher, Plasma Launcher): from the launch point to where the projectile exploded, the same share for every entity it hits.
+- **Rays** (Laser, Rail Gun, Arc): from the turret to where the ray enters the entity; the targets the arc jumps to take the share of its first hit.
+- The distance is a straight line to this turret's own range, while targets are picked in a cube up to the range set in the base GUI (see [[Targeting System]]).
+  So a target in a corner of that cube, or a target of a turret whose own range is shorter than the base's range, can be beyond the turret's range and take the damage at max range.
+
+Not scaled by the falloff: how long the Incendiary Turret's fire burns, and the damage of the vanilla explosion that grenades and rockets set off besides their own damage.
+The Slowing, Teleporter and Melee turrets have no falloff.
+
+**Turn rate:** a turret turns towards its target at a limited speed (`turnRate`) and fires only once it points at the target, see [Aiming](Targeting-System#3-aiming).
+A turn rate of 0 turns instantly, as in the released 4.0 versions.
+
+### Defaults
+
+Values are the defaults from the [[Configuration]].
+"Full damage up to" is the optimal range at the base range, without range upgrades.
+The turn rate is configured in degrees per tick; this table and the tooltips show it in degrees per second (× 20).
+
+| Turret | Optimal range (share of range) | Full damage up to (blocks) | Damage at max range | Turn rate (°/s) |
+|---|---|---|---|---|
+| Disposable Item Turret | 50 % | 5 | 50 % | 200 |
+| Potato Cannon Turret | 50 % | 7.5 | 50 % | 200 |
+| Crossbow Turret | 70 % | 10.5 | 60 % | 240 |
+| Melee Turret | no falloff | – | 100 % | instant |
+| Gun Turret | 60 % | 10.8 | 50 % | 400 |
+| Incendiary Turret | 60 % | 7.2 | 40 % | 300 |
+| Grenade Launcher Turret | 100 % (no falloff) | 18 | 100 % | 160 |
+| Slowing Turret | no falloff | – | – | instant |
+| Rocket Launcher Turret | 100 % (no falloff) | 30 | 100 % | 160 |
+| Teleporter Turret | no falloff | – | – | instant |
+| Arc Turret | 50 % | 7.5 | 30 % | instant |
+| Laser Turret | 50 % | 12.5 | 50 % | 300 |
+| Rail Gun Turret | 100 % (no falloff) | 30 | 100 % | 60 |
+| Plasma Launcher Turret | 70 % | 14 | 50 % | 120 |
+
+Example: the Gun Turret (range 18) deals full damage up to 10.8 blocks, 75 % at 14.4 blocks and 50 % at 18 blocks and beyond.
+With two range upgrades (range 22) it deals full damage up to 13.2 blocks.
+
+### Tooltips
+
+The Shift tooltip of a turret item shows two more lines: **Optimal Range**, e.g. "10.8 blocks (50% damage at 18)", or "Full damage up to 30 blocks" for a turret without falloff, and **Turn Rate**, e.g. "400°/s" or "Instant".
+The item tooltip uses the base range without upgrades.
+The block overlay of a mounted turret shows the same two lines with the range including its base's range upgrades, only to players who may open the base: Jade on 1.20.1, 1.21.1 and 1.21.11, Hwyla and The One Probe on 1.12.2.
+The One Probe's text is put together on the server, so on a dedicated 1.12.2 server these two lines are in English.
+
 ## Gallery
 
 | | | |

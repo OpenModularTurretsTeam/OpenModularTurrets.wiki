@@ -3,6 +3,11 @@
 ###  A list of all the functions for OC/CC peripherals.
 A base is reachable from a computer if it is tier 5 or has a **Serial Port** addon, and OpenComputers or ComputerCraft is installed. It shows up as a peripheral (ComputerCraft) or component (OpenComputers) next to the base.
 
+> **Coming with the next release** ([#539](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/issues/539)): turrets get a turn rate and a range falloff (see [Aiming](Targeting-System#3-aiming)).
+> Computer control is not slowed down by it: `setAllYawPitch` and `setTurretYawPitch` set the aim at once, without the turn rate, and the shots of `forceShootAllTurrets`, `forceShootTurret` and auto fire (`setAllAutoForceFire`, `setTurretAutoForceFire`) are not held back by the aim tolerance.
+> These shots still deal less damage with distance (range falloff, see [[Turret Heads|Turret-Heads#range-falloff-and-turn-rate-next-release]]).
+> The OpenComputers: Rebooted control of turret bases on NeoForge 1.21.1, which also comes with the next release, works the same way.
+
 #### Turret Bases
 |function name   | description   |
 |---|---|

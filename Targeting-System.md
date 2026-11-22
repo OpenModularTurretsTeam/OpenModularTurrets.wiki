@@ -1,4 +1,4 @@
-This page explains which entities a turret is allowed to shoot and how it picks one of them.
+This page explains which entities a turret is allowed to shoot, how it picks one of them and how it aims at it.
 
 ## 1. Which entities are valid targets
 
@@ -70,3 +70,26 @@ Every turret prefers players over mobs a bit, if it is allowed to target players
 Turrets added by other mods set their own weights (see [[Turret API]]).
 
 > **Changed in 4.0:** in 3.x (1.12.2) the factors were *multiplied* and non-players got −100 for PLAYER, which made a single zero factor zero the whole score and inverted the ranking of mobs. In 4.x the factors are added up, and distance is the real distance (3.x used a cube root by mistake).
+
+## 3. Aiming
+
+> **Coming with the next release** of Open Modular Turrets for 1.12.2, 1.20.1, 1.21.1 and 1.21.11 ([#539](https://github.com/OpenModularTurretsTeam/OpenModularTurrets/issues/539)); in the released 4.0 versions every turret turns instantly.
+
+Once a turret has a target, it turns towards the target's eyes at its **turn rate** (`turnRate` in its section of the [[Configuration]]): at most that many degrees per tick, on the yaw and on the pitch each.
+A turn rate of 0 turns instantly.
+The defaults per turret are in [[Turret Heads|Turret-Heads#defaults]]; the tooltips show them in degrees per second.
+
+- A turret with a turn rate fires only once its aim is at most `turrets.aimTolerance` degrees (default 5) off the direction to the target.
+- While it is still turning it uses nothing: no energy, no ammo, and its cooldown is not reset.
+  The cooldown keeps running, so it fires on the first tick its aim is within the tolerance.
+- The shot itself is aimed as before: projectiles go along the lead (the predicted position of a moving target), rays towards the target's eyes, not along the turret's current aim.
+- The turn rate does not change which target is picked: a turret keeps turning after its target, also one it cannot catch up with (for example a mob circling close around a slow turret), and does not fire at it until its aim is within the tolerance.
+- A turret keeps its aim when the world is saved and goes on turning from there.
+- Turrets from other mods turn instantly unless their mod gives them a turn rate (see [[Turret API]]).
+
+**Computer control** (OpenComputers and ComputerCraft on 1.12.2, OpenComputers: Rebooted on NeoForge 1.21.1): a yaw and pitch set by a computer is taken at once, without the turn rate.
+Forced shots and auto fire are not held back by the aim tolerance, but they still deal less damage with distance (range falloff, see [[Turret Heads|Turret-Heads#range-falloff-and-turn-rate-next-release]]).
+See [[OC CC Functions]].
+
+**Contraptions** (Sable on 1.21.1): when a contraption rotates, a turret on it turns against the rotation at its turn rate, so a fast turning contraption can keep a slow turret from lining up.
+The range falloff is measured in world space.
